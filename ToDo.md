@@ -6,6 +6,7 @@
 - [ ] Implement a function to kill all states that are from IPs not in a "whitelist"
 - [ ] Implement authentification to get the PHPSession automatically at script launch
 - [ ] Add statistic view to the main window
+- [ ] Documentation and commenting on the code
 
 ## Possible functionality 
 - [ ] Implement a block schedule directly inside the script, instead of relying on a PFSense scheduled rule
